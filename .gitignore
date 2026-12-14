@@ -1,0 +1,45 @@
+# ── Model weights (too large for Git) ────────────────────────────────────────
+saved_model/
+results/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# ── Hugging Face cache ────────────────────────────────────────────────────────
+.cache/
+~/.cache/huggingface/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Environment secrets ───────────────────────────────────────────────────────
+.env
+
+# ── OS artefacts ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Helper / scratch scripts ─────────────────────────────────────────────────
+inspect_nb.py
+inspect_nb_deep.py
+create_notebook.py
+build_pipeline_notebook.py
+run_notebook.py
