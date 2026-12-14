@@ -220,7 +220,7 @@ All scenarios fit on a free Google Colab T4 GPU (14.56 GB VRAM).
 
 ---
 
-## Known Limitations
+## Limitations
 
 - **Surprise class** is the hardest (only 3.6% of training data, F1=0.70). The model often confuses it with Joy.
 - **LLM response variability** — the decoder uses greedy decoding for determinism, but responses may vary slightly with different model versions.
@@ -230,20 +230,6 @@ All scenarios fit on a free Google Colab T4 GPU (14.56 GB VRAM).
 
 ---
 
-## Concepts Demonstrated
-
-- Transformer fine-tuning (DistilBERT, encoder-only)
-- Transfer learning and classification heads
-- Tokenization, attention masks, sequence truncation
-- Hugging Face Trainer API with custom metrics
-- Encoder-decoder architecture separation
-- Decoder-only LLM integration (Qwen2.5)
-- Prompt engineering for structured JSON output
-- 4-bit quantization (bitsandbytes / QLoRA config)
-- Modular ML system design
-- End-to-end model orchestration
-
----
 
 ## License
 
